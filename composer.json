@@ -1,0 +1,24 @@
+{
+  "name": "sinister/dnevnikru_vanill_php",
+  "autoload": {
+    "psr-4": {
+      "Core\\": "Core",
+      "Repository\\": "Repository",
+      "Middleware\\": "Middleware",
+      "Auth\\": "Auth",
+      "Controller\\": "Controller",
+      "Traits\\": "Trait",
+      "Validation\\": "Validation",
+      "Service\\": "Service",
+      "Contracts\\": "Contracts",
+      "Models\\": "Models"
+    }
+  },
+  "authors": [
+    {
+      "name": "Bakamashine",
+      "email": "ivan.fa.002@gmail.com"
+    }
+  ],
+  "require": {}
+}
